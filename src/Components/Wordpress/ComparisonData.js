@@ -1,4 +1,4 @@
-const comparisonData = [
+const ComparisonData = [
   {
     feature: "WP Auto-updates",
     starter: "Core Only",
@@ -57,4 +57,4 @@ const comparisonData = [
   },
 ];
 
-export default comparisonData;
+export default ComparisonData;
