@@ -1,5 +1,5 @@
 import React from "react";
-import { serverSideData } from "./serverDetailsData";
+import { serverSideData } from "./ServerDetailsData";
 
 import OsInfoCard from "./OsInfoCard";
 import StorageHealthCard from "./StorageHealthCard";
