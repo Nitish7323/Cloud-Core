@@ -1,4 +1,4 @@
-import comparisonData from "./comparisonData";
+import comparisonData from "./ComparisonData";
 import ComparisonRow from "./ComparisonRow";
 
 const ComparisonTable = () => {
