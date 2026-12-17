@@ -1,5 +1,5 @@
 import ComparisonTable from "./ComparisonTable";
-import { ComparisonData } from "./ComparisonData";
+import { comparisonData } from "./ComparisonData";
 
 const Comparison = () => {
   return (
