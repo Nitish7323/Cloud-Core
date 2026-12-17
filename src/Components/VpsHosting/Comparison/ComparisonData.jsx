@@ -1,4 +1,4 @@
-export const ComparisonData = [
+export const comparisonData = [
   {
     feature: "CPU Arch",
     starter: "AMD EPYC™",
